@@ -18,7 +18,3 @@ javac -encoding UTF-8 -d out src/Exercise1/BalancedBrackets.java src/Exercise1/B
 java -cp out Exercise1.BracketBalancedDemo
 java -cp out Exercise2.ReverseEquationDemo
 ```
-
-## Source
-
-The original solution files credit İlke Deniz Karakaş. This copy retains the exercise implementations and updates the student details and repository layout.

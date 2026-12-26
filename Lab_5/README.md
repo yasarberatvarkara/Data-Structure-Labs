@@ -23,6 +23,4 @@ java -cp out exercise3.PalindromeDemo
 
 Sample input for `exercise3.PalindromeDemo`: `level`
 
-## Source
-
-The original solution files credit İlke Deniz Karakaş. Exercise 1 uses circular indexing so that removing an item frees a slot for the next insertion.
+Exercise 1 uses circular indexing so that removing an item frees a slot for the next insertion.

@@ -3,7 +3,6 @@
  * Student Name: Yaşar Berat Varkara
  * Student ID: 230446011
  * Lab Date: 24.12.2026
- * Original solution credit: see README.md
  */
 package Exercise1;
 
